@@ -94,6 +94,16 @@ The user needs desktop Chrome or Edge 133 or later, with "Allow User Scripts" tu
   - scrollContainer: `div.chat-detail-main`
   - composerRoot: `.chat-editor-content`
   - sendButton: `.send-button-container:not(.disabled)`
+- WorkBuddy:
+  - userTurn: `.cr-self-message`
+  - reply (one per AI reply): `.cr-agent .cr-agent__content`
+  - thinkingBlock: `.cr-reasoning, .cr-collapse`
+  - codeBlock: `.cr-code-block__pre`
+  - composer: `.cr-input-container [data-slate-editor="true"][role="textbox"]`
+  - sidebar: `.conversation-sidebar`
+  - scrollContainer: `.cr-message-list`
+  - composerRoot: `.cr-input-container`
+  - sendButton: `.cr-input-toolbar__send`
 
 ## Example (for ChatGPT; use your create page’s "matches")
 
