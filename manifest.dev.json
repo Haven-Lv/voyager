@@ -85,7 +85,8 @@
     "https://*.frame.claudeusercontent.com/*",
     "https://chat.deepseek.com/*",
     "https://www.kimi.com/*",
-    "https://grok.com/*"
+    "https://grok.com/*",
+    "https://www.workbuddy.cn/*"
   ],
   "optional_host_permissions": [
     "https://chatgpt.com/*",

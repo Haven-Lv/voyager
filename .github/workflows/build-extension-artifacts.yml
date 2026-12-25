@@ -46,6 +46,20 @@ jobs:
             scripts/__tests__/build-plugin-catalog.test.ts \
             scripts/__tests__/plugin-new.test.ts
 
+      - name: Generate skills & create docs snapshot
+        run: |
+          bun run skills:build
+          bun run format:check || true
+
+      - name: Upload generated skills docs artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-skills-docs
+          path: |
+            docs/public/skills/write-voyager-plugin
+            docs/public/create
+          retention-days: 7
+
       - name: Build Chrome & Edge extensions
         run: |
           bun run build:chrome

@@ -27,6 +27,7 @@ describe('WorkBuddy content markers', () => {
       '<div class="cr-agent" data-message-id="a-1" data-user-message-id="u-1">' +
       '<div class="cr-agent__body">' +
       '<div class="cr-agent__content" id="answer" data-assistant-content="true">' +
+      '<div class="cr-collapse cr-collapse--completed" id="collapse-process"><div class="cr-collapse__header">已完成 20m 59s</div></div>' +
       '<div class="cr-reasoning" id="thought">Thinking</div>' +
       '<pre class="cr-code-block__pre" id="code"><code>const x = 1;</code></pre>' +
       '</div>' +
@@ -36,7 +37,7 @@ describe('WorkBuddy content markers', () => {
     expect(ids(workbuddy.selectors.scrollContainer)).toEqual(['scroller']);
     expect(ids(workbuddy.selectors.userTurn)).toEqual(['user']);
     expect(ids(workbuddy.selectors.assistantTurn)).toEqual(['answer']);
-    expect(ids(workbuddy.selectors.thinkingBlock)).toEqual(['thought']);
+    expect(ids(workbuddy.selectors.thinkingBlock)).toEqual(['collapse-process', 'thought']);
     expect(ids(workbuddy.selectors.codeBlock)).toEqual(['code']);
 
     const keyAttr = workbuddy.export?.messageKey;

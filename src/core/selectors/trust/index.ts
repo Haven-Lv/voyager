@@ -12,8 +12,8 @@ import { GEMINI_TRUST_1 } from './gemini1';
 import { GEMINI_TRUST_2 } from './gemini2';
 import { GROK_TRUST } from './grok';
 import { KIMI_TRUST } from './kimi';
-import { WORKBUDDY_TRUST } from './workbuddy';
 import type { TrustMap } from './types';
+import { WORKBUDDY_TRUST } from './workbuddy';
 
 export type { TrustEntry, TrustMap, TrustTier } from './types';
 

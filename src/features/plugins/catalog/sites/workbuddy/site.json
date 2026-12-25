@@ -6,7 +6,7 @@
   "selectors": {
     "userTurn": ".cr-self-message",
     "assistantTurn": ".cr-agent .cr-agent__content",
-    "thinkingBlock": ".cr-reasoning",
+    "thinkingBlock": ".cr-reasoning, .cr-collapse",
     "codeBlock": ".cr-code-block__pre",
     "composer": ".cr-input-container [data-slate-editor=\"true\"][role=\"textbox\"]",
     "sidebar": ".conversation-sidebar",
