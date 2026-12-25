@@ -1,0 +1,33 @@
+{
+  "$schema": "https://voyager.nagi.fun/site.schema.json",
+  "id": "workbuddy",
+  "label": "WorkBuddy",
+  "matches": ["https://www.workbuddy.cn/*"],
+  "selectors": {
+    "userTurn": ".cr-self-message",
+    "assistantTurn": ".cr-agent .cr-agent__content",
+    "thinkingBlock": ".cr-reasoning",
+    "codeBlock": ".cr-code-block__pre",
+    "composer": ".cr-input-container [data-slate-editor=\"true\"][role=\"textbox\"]",
+    "sidebar": ".conversation-sidebar",
+    "scrollContainer": ".cr-message-list",
+    "composerRoot": ".cr-input-container",
+    "sendButton": ".cr-input-toolbar__send"
+  },
+  "theme": {
+    "hostSelector": "html",
+    "lightSelector": "html.light",
+    "darkSelector": "html.dark"
+  },
+  "brandColor": "#2563eb",
+  "capabilities": ["chat", "sidebar", "composer", "darkMode"],
+  "conversationIdPattern": "^/app/conversation/([0-9a-zA-Z_-]+)/?",
+  "routeWords": ["app", "conversation"],
+  "export": {
+    "version": 1,
+    "read": "virtual",
+    "messageKey": "data-cr-frame-id",
+    "title": ".conversation-sidebar [class*=\"_selected_\"] [class*=\"_titleStatic_\"]",
+    "generating": ".cr-agent[data-message-processing=\"true\"]"
+  }
+}

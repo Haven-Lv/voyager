@@ -48,6 +48,7 @@ describe('build-plugin-catalog', () => {
         'gemini.google.com',
         'grok.com',
         'www.kimi.com',
+        'www.workbuddy.cn',
       ].map((host) => `${host}.json`),
     );
     // Wildcard patterns (https://*.frame.claudeusercontent.com/*) have no host

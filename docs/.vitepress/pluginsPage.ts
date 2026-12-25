@@ -27,6 +27,7 @@ export const PLUGIN_SITES = [
   'deepseek',
   'kimi',
   'grok',
+  'workbuddy',
 ] as const;
 export type PluginSite = (typeof PLUGIN_SITES)[number];
 
@@ -40,6 +41,7 @@ const NAMING_SITES: readonly PluginSite[] = [
   'deepseek',
   'kimi',
   'grok',
+  'workbuddy',
   'gemini',
   'aistudio',
 ];
@@ -52,6 +54,7 @@ const SITE_HOSTS: Readonly<Record<PluginSite, readonly string[]>> = {
   deepseek: ['chat.deepseek.com'],
   kimi: ['www.kimi.com'],
   grok: ['grok.com'],
+  workbuddy: ['www.workbuddy.cn'],
 };
 
 /** Rows in reading order: the features people come for first. Unlisted ones follow. */

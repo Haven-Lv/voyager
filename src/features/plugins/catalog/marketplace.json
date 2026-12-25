@@ -332,6 +332,21 @@
       "name": "grok-palette",
       "source": "sites/grok/plugins/palette/plugin.json",
       "official": true
+    },
+    {
+      "name": "workbuddy-export",
+      "source": "sites/workbuddy/plugins/export/plugin.json",
+      "official": true
+    },
+    {
+      "name": "workbuddy-timeline",
+      "source": "sites/workbuddy/plugins/timeline/plugin.json",
+      "official": true
+    },
+    {
+      "name": "workbuddy-site-check",
+      "source": "sites/workbuddy/plugins/site-check/plugin.json",
+      "official": true
     }
   ]
 }

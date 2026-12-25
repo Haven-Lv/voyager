@@ -12,6 +12,7 @@ import { GEMINI_TRUST_1 } from './gemini1';
 import { GEMINI_TRUST_2 } from './gemini2';
 import { GROK_TRUST } from './grok';
 import { KIMI_TRUST } from './kimi';
+import { WORKBUDDY_TRUST } from './workbuddy';
 import type { TrustMap } from './types';
 
 export type { TrustEntry, TrustMap, TrustTier } from './types';
@@ -28,6 +29,7 @@ export const SITE_TRUST = {
   deepseek: DEEPSEEK_TRUST,
   kimi: KIMI_TRUST,
   grok: GROK_TRUST,
+  workbuddy: WORKBUDDY_TRUST,
 } satisfies Readonly<Record<string, TrustMap>>;
 
 /**
@@ -36,4 +38,4 @@ export const SITE_TRUST = {
  * adapter. Grok shipped without online locators; give it a contract (and remove it here) to
  * admit any.
  */
-export const NO_ONLINE_LOCATORS: readonly string[] = ['grok'];
+export const NO_ONLINE_LOCATORS: readonly string[] = ['grok', 'workbuddy'];

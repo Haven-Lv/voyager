@@ -27,6 +27,7 @@ export const IconClaude = logo('claude');
 export const IconDeepSeek = logo('deepseek');
 export const IconGrok = logo('grok');
 export const IconKimi = logo('kimi');
+export const IconWorkBuddy = logo('workbuddy');
 export const IconAIStudio = logo('aistudio');
 export const IconGemini = logo('gemini');
 export const IconPerplexity = logo('perplexity');

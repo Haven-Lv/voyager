@@ -351,6 +351,7 @@ function resolveDiagnosticSite(activeUrl: string): DiagnosticSite {
     if (hostname === 'grok.com' || (hostname === 'x.com' && url.pathname.startsWith('/i/grok'))) {
       return 'grok';
     }
+    if (hostname === 'workbuddy.cn' || hostname.endsWith('.workbuddy.cn')) return 'workbuddy';
     return url.protocol === 'http:' || url.protocol === 'https:' ? 'custom' : 'unknown';
   } catch {
     return 'unknown';

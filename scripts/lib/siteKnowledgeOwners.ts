@@ -149,13 +149,13 @@ export const SITE_KNOWLEDGE_OWNERS: readonly SiteKnowledgeOwner[] = [
   {
     kind: 'table',
     path: 'src/core/selectors/trust/index.ts',
-    sites: ['gemini', 'aistudio', 'chatgpt', 'claude', 'deepseek', 'kimi', 'grok'],
+    sites: ['gemini', 'aistudio', 'chatgpt', 'claude', 'deepseek', 'kimi', 'grok', 'workbuddy'],
     reason: 'Per-site packaged selector trust tiers.',
   },
   {
     kind: 'table',
     path: 'src/core/icons/platformLogos.ts',
-    sites: ['gemini', 'aistudio', 'chatgpt', 'claude', 'deepseek', 'grok', 'kimi'],
+    sites: ['gemini', 'aistudio', 'chatgpt', 'claude', 'deepseek', 'grok', 'kimi', 'workbuddy'],
     reason: 'Bundled platform logo identity table.',
   },
   {

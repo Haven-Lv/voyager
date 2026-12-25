@@ -42,6 +42,7 @@ export const KNOWN_SITE_IDS = [
   'deepseek',
   'grok',
   'kimi',
+  'workbuddy',
 ] as const;
 export type KnownSiteId = (typeof KNOWN_SITE_IDS)[number];
 
